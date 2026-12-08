@@ -195,6 +195,13 @@
       .news-date small{display:block; font-size:11.5px; color:var(--muted); font-family:"Zen Kaku Gothic New",sans-serif; font-weight:700; letter-spacing:.06em}
       .news-item h3{font-family:"Shippori Mincho",serif; margin:0 0 6px; font-size:18px; line-height:1.5}
       .news-item p{margin:0; font-size:14.5px; color:var(--ink-2)}
+      .news-links{list-style:none; margin:12px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:8px}
+      .news-links a{
+        display:inline-flex; align-items:center; gap:5px; min-height:40px; padding:8px 14px;
+        border:1px solid var(--line-strong); border-radius:999px; text-decoration:none;
+        font-size:13px; font-weight:700; color:var(--ink); background:var(--surface-2);
+      }
+      .news-links a:hover{border-color:var(--gold); color:var(--accent)}
       @media (max-width:520px){ .news-item{flex-direction:column; gap:12px} }
 
       /* ---------- PLATFORM LINKS ---------- */
@@ -444,6 +451,20 @@
           <h2>お知らせ</h2>
         </div>
         <div class="news-item" style="margin-bottom:14px">
+          <div class="news-date">2026年12月8日<small>紹介記事公開</small></div>
+          <div>
+            <h3>有料小説5作の紹介記事をnoteで公開しました</h3>
+            <p>有料小説5作の紹介記事をnoteで公開しました。各作品のあらすじと読みどころを、ネタバレなしで紹介しています。気になる作品があれば、ぜひ紹介記事からご覧ください。</p>
+            <ul class="news-links">
+              <li><a href="https://note.com/magarine0516/n/n8dca0fc224d7" target="_blank" rel="noopener">『白亜の街の死角』紹介 ↗</a></li>
+              <li><a href="https://note.com/magarine0516/n/n4f8775abab9e" target="_blank" rel="noopener">『善人不在の探偵事務所』紹介 ↗</a></li>
+              <li><a href="https://note.com/magarine0516/n/na9e9d7d69887" target="_blank" rel="noopener">『ROOM 0 ―欲望の檻―』紹介 ↗</a></li>
+              <li><a href="https://note.com/magarine0516/n/n191b3c0f185b" target="_blank" rel="noopener">『午前0時のクズ人間』紹介 ↗</a></li>
+              <li><a href="https://note.com/magarine0516/n/nb1bee7ae1b8f" target="_blank" rel="noopener">『誰がための最期』紹介 ↗</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="news-item" style="margin-bottom:14px">
           <div class="news-date">2026年12月7日<small>15:00 連載開始</small></div>
           <div>
             <h3>『蛭間楓シリーズ』連載開始</h3>
@@ -633,7 +654,10 @@
               <div class="tags"><span class="tag gold">蛭間楓 登場</span><span class="tag">第1作</span><span class="tag">note販売</span></div>
               <div class="work-foot">
                 <div class="price">300円<small>第一章まで無料</small></div>
-                <a class="work-link" href="https://note.com/magarine0516" target="_blank" rel="noopener">noteで読む ↗</a>
+                <div class="work-links">
+                  <a class="work-link" href="https://note.com/magarine0516" target="_blank" rel="noopener">noteで読む ↗</a>
+                  <a class="work-link secondary" href="https://note.com/magarine0516/n/n8dca0fc224d7" target="_blank" rel="noopener">紹介記事はこちら ↗</a>
+                </div>
               </div>
             </div>
           </article>
@@ -649,7 +673,10 @@
               <div class="tags"><span class="tag gold">蛭間楓 登場</span><span class="tag">全8章</span><span class="tag">約13,000字</span><span class="tag">note販売</span></div>
               <div class="work-foot">
                 <div class="price">300円<small>第一章まで無料</small></div>
-                <a class="work-link" href="https://note.com/magarine0516" target="_blank" rel="noopener">noteで読む ↗</a>
+                <div class="work-links">
+                  <a class="work-link" href="https://note.com/magarine0516" target="_blank" rel="noopener">noteで読む ↗</a>
+                  <a class="work-link secondary" href="https://note.com/magarine0516/n/n4f8775abab9e" target="_blank" rel="noopener">紹介記事はこちら ↗</a>
+                </div>
               </div>
             </div>
           </article>
@@ -665,7 +692,10 @@
               <div class="tags"><span class="tag gold">蛭間楓 登場</span><span class="tag">全15章＋前後編</span><span class="tag">約13,000字</span></div>
               <div class="work-foot">
                 <div class="price">300円<small>プロローグ＋第一章 無料</small></div>
-                <a class="work-link" href="https://note.com/magarine0516/n/n7b7329ca9cf9" target="_blank" rel="noopener">noteで読む ↗</a>
+                <div class="work-links">
+                  <a class="work-link" href="https://note.com/magarine0516/n/n7b7329ca9cf9" target="_blank" rel="noopener">noteで読む ↗</a>
+                  <a class="work-link secondary" href="https://note.com/magarine0516/n/na9e9d7d69887" target="_blank" rel="noopener">紹介記事はこちら ↗</a>
+                </div>
               </div>
             </div>
           </article>
@@ -681,7 +711,10 @@
               <div class="tags"><span class="tag gold">代表作</span><span class="tag">全六章</span><span class="tag">11,732字</span></div>
               <div class="work-foot">
                 <div class="price">300円<small>第一章まで無料</small></div>
-                <a class="work-link" href="https://note.com/magarine0516/n/nc2c9db7ea2ff" target="_blank" rel="noopener">noteで読む ↗</a>
+                <div class="work-links">
+                  <a class="work-link" href="https://note.com/magarine0516/n/nc2c9db7ea2ff" target="_blank" rel="noopener">noteで読む ↗</a>
+                  <a class="work-link secondary" href="https://note.com/magarine0516/n/n191b3c0f185b" target="_blank" rel="noopener">紹介記事はこちら ↗</a>
+                </div>
               </div>
             </div>
           </article>
@@ -697,7 +730,10 @@
               <div class="tags"><span class="tag gold">蛭間楓 登場</span><span class="tag">全八章＋終章</span><span class="tag">12,296字</span></div>
               <div class="work-foot">
                 <div class="price">300円<small>第一章まで無料</small></div>
-                <a class="work-link" href="https://note.com/magarine0516/n/nad3a0dbd1222" target="_blank" rel="noopener">noteで読む ↗</a>
+                <div class="work-links">
+                  <a class="work-link" href="https://note.com/magarine0516/n/nad3a0dbd1222" target="_blank" rel="noopener">noteで読む ↗</a>
+                  <a class="work-link secondary" href="https://note.com/magarine0516/n/nb1bee7ae1b8f" target="_blank" rel="noopener">紹介記事はこちら ↗</a>
+                </div>
               </div>
             </div>
           </article>
